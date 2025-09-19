@@ -205,7 +205,7 @@ export const AdoptableDogsCarousel: React.FC = () => {
     {
       id: 'dog_004',
       name: 'Bella',
-      image: 'https://images.pexels.com/photos/1563355/pexels-photo-1563355.jpeg?auto=compress&cs=tinysrgb&w=400',
+      image: 'https://images.pexels.com/photos/2364296/pexels-photo-2364296.jpeg?auto=compress&cs=tinysrgb&w=400',
       age: '~4 years',
       gender: 'female',
       vaccinated: true,
