@@ -1,0 +1,23 @@
+{
+  "name": "StrayPaws - NGO Dog Tracking Platform",
+  "short_name": "StrayPaws",
+  "description": "QR dog tracking, incident reporting, adoption and volunteer platform for street dog welfare",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#38B2AC",
+  "background_color": "#FFF6ED",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["social", "utilities", "productivity"],
+  "orientation": "portrait-primary"
+}
