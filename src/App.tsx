@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useState } from 'react';
 import { Routes, Route, useParams, useNavigate, BrowserRouter } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -314,6 +315,16 @@ function App() {
         </AnimatePresence>
       </div>
     </BrowserRouter>
+=======
+import React from 'react';
+
+function App() {
+  return (
+    <div className="App">
+      <h1>StrayPaws - NGO QR Dog Tracking & Community Platform</h1>
+      <p>Welcome to StrayPaws! The application is now running.</p>
+    </div>
+>>>>>>> 414d155e7f3741d14140fad6f923eb584892a422
   );
 }
 
