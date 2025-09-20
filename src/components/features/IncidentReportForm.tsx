@@ -361,7 +361,7 @@ export const IncidentReportForm: React.FC<IncidentReportFormProps> = ({
                   />
                   <Input
                     label="Contact Number (optional)"
-                    placeholder="+91 XXXXX XXXXX"
+                    placeholder="+91 7702803066"
                     value={formData.reporterContact}
                     onChange={(e) => setFormData({ ...formData, reporterContact: e.target.value })}
                     icon={Phone}
@@ -473,7 +473,7 @@ export const IncidentReportForm: React.FC<IncidentReportFormProps> = ({
               <div>
                 <h4 className="font-medium text-red-800 dark:text-red-200 mb-1">Emergency Situations</h4>
                 <p className="text-red-700 dark:text-red-300 text-sm">
-                  For immediate emergencies, call our 24/7 helpline: <strong>+91-XXXX-XXXXXX</strong>
+                  For immediate emergencies, call our 24/7 helpline: <strong>+91-7702803066</strong>
                 </p>
               </div>
             </div>

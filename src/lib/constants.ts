@@ -27,7 +27,7 @@ export const ANIMATIONS = {
 } as const;
 
 export const EMERGENCY_CONTACTS = {
-  helpline: '+91-XXXX-XXXXXX',
+  helpline: '+91-7702803066',
   email: 'help@straypaws.org',
   rabies_hotline: '+91-XXXX-RABIES',
 } as const;

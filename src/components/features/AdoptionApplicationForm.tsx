@@ -256,7 +256,7 @@ export const AdoptionApplicationForm: React.FC<AdoptionApplicationFormProps> = (
         >
           <Input
             label="Phone Number *"
-            placeholder="+91 XXXXX XXXXX"
+            placeholder="+91 7702803066"
             value={formData.applicant_phone}
             onChange={(e) => setFormData({ ...formData, applicant_phone: e.target.value })}
             icon={Phone}

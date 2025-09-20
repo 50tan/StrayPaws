@@ -304,7 +304,7 @@ export const VolunteerSignupForm: React.FC<VolunteerSignupFormProps> = ({
         <motion.div variants={itemVariants}>
           <Input
             label="Phone Number *"
-            placeholder="+91 XXXXX XXXXX"
+            placeholder="+91 7702803066"
             value={formData.phone}
             onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
             icon={Phone}

@@ -202,8 +202,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Support
 
 For support and questions:
-- **Email**: help@straypaws.org
-- **Emergency**: +91-XXXX-XXXXXX
+- **Email**: pawpatrolngo@gmail.com
+- **Emergency**: +91-7702803066
 - **Documentation**: [docs.straypaws.org](https://docs.straypaws.org)
 
 ## Acknowledgments

@@ -341,7 +341,7 @@ export const FeedingCentresMap: React.FC = () => {
             />
             <Input
               label="Contact Number"
-              placeholder="+91 XXXXX XXXXX"
+              placeholder="+91 7702803066 "
               value={newCentre.contact}
               onChange={(e) => setNewCentre({ ...newCentre, contact: e.target.value })}
             />

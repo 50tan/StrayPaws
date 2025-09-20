@@ -165,7 +165,7 @@ export const DogProfile: React.FC<DogProfileProps> = ({ dog, onUpdate }) => {
               <Button
                 icon={Phone}
                 variant="outline"
-                onClick={() => window.open('tel:+91-XXXX-XXXXXX')}
+                onClick={() => window.open('tel:+91-7702803066')}
               >
                 Emergency Call
               </Button>
@@ -296,7 +296,7 @@ export const DogProfile: React.FC<DogProfileProps> = ({ dog, onUpdate }) => {
           </p>
           <p className="flex items-start">
             <span className="w-2 h-2 bg-yellow-500 rounded-full mt-2 mr-3 flex-shrink-0" />
-            Emergency helpline: <strong>+91-XXXX-XXXXXX</strong>
+            Emergency helpline: <strong>+91-7702803066</strong>
           </p>
         </div>
       </Card>
