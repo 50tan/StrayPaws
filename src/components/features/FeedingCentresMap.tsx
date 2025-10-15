@@ -7,7 +7,6 @@ import { Badge } from '../ui/Badge';
 import { Modal } from '../ui/Modal';
 import { Input } from '../ui/Input';
 import { Textarea } from '../ui/Textarea';
-import { feedingCentresApi } from '../../lib/api/feedingCentres';
 import { useGeolocation } from '../../lib/hooks/useGeolocation';
 
 const MAPBOX_TOKEN = import.meta.env.VITE_MAPBOX_ACCESS_TOKEN || 'pk.demo';
